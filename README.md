@@ -1,6 +1,6 @@
 ## Les méthodes de test
 
-Une classe de test est simplement une classe déclarant des méthodes publiques sans paramètre et sans valeur de retour et qui sont annotées par @Test.
+Une classe de test est simplement une classe déclarant des méthodes publiques sans paramètre et sans valeur de retour et qui sont annotées par `@Test`.
 
 Une méthode de test contient :
 
